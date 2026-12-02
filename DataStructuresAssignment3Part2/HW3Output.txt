@@ -1,0 +1,57 @@
+true
+1342459923
+1342459923
+false
+769303883
+Invalid line discarded: 
+Invalid line discarded: :b,,
+Invalid line discarded: d,FUELOIL,100
+Invalid line discarded: Ken Thompson:b,FUELOIL,25
+Invalid line discarded: Ada Lovelace,1815:c,DEISEL,6
+Invalid line discarded: Ken Thompson:,1943:b,FUELOIL,300
+Invalid line discarded: c,GASOLINE,9
+Invalid line discarded: Ken Thompson,1943:c,GASOLINE,-98
+Invalid line discarded: James Gosling,1955:c,GASOLINE,20o
+Invalid line discarded: James Gosling,1955:b,FUELOIL,81902
+
+Number of mappings: 8
+
+Owner [name=Tim Berners-Lee, yearOfBirth=1955]
+Boat [boatLength=300, powerSource=Electricity]
+
+Owner [name=Alan Turing, yearOfBirth=1912]
+Car [engineSize=4, powerSource=Gasoline]
+
+Owner [name=Guido van Rossum, yearOfBirth=1956]
+Car [engineSize=10, powerSource=Electricity]
+
+Owner [name=Dennis Ritchie, yearOfBirth=1941]
+Boat [boatLength=42, powerSource=Electricity]
+
+Owner [name=John von Neumann, yearOfBirth=1903]
+Car [engineSize=6, powerSource=FuelOil]
+
+Owner [name=Grace Hopper, yearOfBirth=1906]
+Boat [boatLength=100, powerSource=Gasoline]
+
+Owner [name=Brian Kernighan, yearOfBirth=1942]
+Car [engineSize=4, powerSource=Gasoline]
+
+Owner [name=Bjarne Stroustrup, yearOfBirth=1950]
+Car [engineSize=9, powerSource=FuelOil]
+
+Contains Alan Turing: true
+Removed: Car [engineSize=4, powerSource=Gasoline]
+
+Contains Nobody: false
+Removed: null
+
+Assignment 3 - Part 2:
+Owner [name=Bjarne Stroustrup, yearOfBirth=1950]
+Owner [name=Brian Kernighan, yearOfBirth=1942]
+Owner [name=Grace Hopper, yearOfBirth=1906]
+Owner [name=John von Neumann, yearOfBirth=1903]
+Owner [name=Dennis Ritchie, yearOfBirth=1941]
+Owner [name=Guido van Rossum, yearOfBirth=1956]
+Owner [name=Tim Berners-Lee, yearOfBirth=1955]
+All owners popped from stack
